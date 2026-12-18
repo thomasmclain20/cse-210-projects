@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="Thomas McLain's portfolio and resume." />
+        <meta name="author" content="" />
+        <title>Thomas McLain | Portfolio</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+        <style>
+            .home-page {
+                background: linear-gradient(180deg, #f8fafc 0%, #edf2f7 100%);
+            }
+
+            .home-page header.masthead {
+                min-height: 27rem;
+                display: flex;
+                align-items: center;
+                background-color: #20364b;
+                background-size: cover;
+                background-position: center 60%;
+                overflow: hidden;
+            }
+
+            .home-page header.masthead:before {
+                background-image: linear-gradient(90deg, rgba(18, 35, 54, 0.96), rgba(18, 35, 54, 0.66), rgba(18, 35, 54, 0.24)), url("assets/img/professional.jpg");
+                background-position: center 60%;
+                background-size: cover;
+                filter: blur(8px);
+                opacity: 1;
+            }
+
+            .home-page header.masthead:after {
+                content: "";
+                position: absolute;
+                inset: 0;
+                z-index: 0;
+                background: url("assets/img/professional.jpg") no-repeat 92% center / auto 90%;
+            }
+
+            .home-page header.masthead > .container {
+                z-index: 1;
+            }
+
+            .home-page .site-heading h1 {
+                max-width: 9ch;
+                font-size: clamp(3rem, 4.2vw, 4rem);
+                line-height: 1.05;
+                text-shadow: 0 2px 18px rgba(0, 0, 0, 0.3);
+            }
+
+            .home-page header.masthead .site-heading {
+                text-align: left;
+            }
+
+            .home-content {
+                padding-top: 2rem;
+                padding-bottom: 2rem;
+            }
+
+            .home-content > .row > div {
+                padding: clamp(1.5rem, 4vw, 3rem);
+                border: 1px solid rgba(32, 54, 75, 0.08);
+                border-radius: 1rem;
+                background: #fff;
+                box-shadow: 0 1rem 2.5rem rgba(32, 54, 75, 0.08);
+            }
+
+            .home-content .profile-section + .profile-section {
+                margin-top: 2rem;
+                padding-top: 2rem;
+                border-top: 1px solid #dee2e6;
+            }
+
+            .home-content .eyebrow {
+                margin: 0 0 0.5rem;
+                color: #0085a1;
+                font-family: "Open Sans", sans-serif;
+                font-size: 0.75rem;
+                font-weight: 700;
+                letter-spacing: 0.1em;
+                text-transform: uppercase;
+            }
+
+            .home-content .section-intro {
+                margin: 0 0 1.25rem;
+                color: #5f6b76;
+            }
+
+            .home-content .resume-subsection + .resume-subsection {
+                margin-top: 1.75rem;
+            }
+
+            .home-content .resume-subsection h3 {
+                margin-bottom: 0.75rem;
+                font-size: 1.35rem;
+            }
+
+            .home-content .resume-entry {
+                padding: 1.25rem 0;
+                border-top: 1px solid #edf2f7;
+            }
+
+            .home-content .resume-entry h4 {
+                margin: 0 0 0.25rem;
+                font-size: 1.1rem;
+            }
+
+            .home-content .resume-entry h4 span {
+                font-weight: 400;
+            }
+
+            .home-content .entry-meta {
+                color: #6c757d;
+                font-family: "Open Sans", sans-serif;
+                font-size: 0.9rem;
+            }
+
+            .home-content .entry-meta {
+                margin: 0 0 0.75rem;
+            }
+
+            .home-content .resume-columns {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 1.5rem;
+            }
+
+            .home-content .resume-columns > div {
+                padding: 1.25rem;
+                border-radius: 0.75rem;
+                background: #f8fafc;
+            }
+
+            .home-content .resume-columns h3 {
+                font-size: 1.2rem;
+            }
+
+            .home-content .interest-list > li {
+                margin-bottom: 1rem;
+            }
+
+            .home-content .interest-list ul {
+                margin-top: 0.5rem;
+            }
+
+            @media (min-width: 992px) {
+                .home-page #mainNav > .container {
+                    position: relative;
+                }
+
+                .home-page #navbarResponsive {
+                    position: absolute;
+                    left: 50%;
+                    width: max-content;
+                    transform: translateX(-50%);
+                }
+
+                .home-page #navbarResponsive .navbar-nav {
+                    margin-left: 0 !important;
+                }
+            }
+
+            @media (max-width: 575.98px) {
+                .home-page header.masthead {
+                    min-height: 22rem;
+                }
+
+                .home-page header.masthead:after {
+                    background-position: right center;
+                    background-size: auto 52%;
+                }
+
+                .home-page header.masthead .site-heading {
+                    text-align: left;
+                }
+
+                .home-page .site-heading h1 {
+                    max-width: 6ch;
+                    font-size: 2.25rem;
+                }
+
+                .home-content .resume-columns {
+                    grid-template-columns: 1fr;
+                }
+            }
+        </style>
+    </head>
+    <body class="home-page">
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-light" id="mainNav">
+            <div class="container px-4 px-lg-5">
+                <a class="navbar-brand" href="index.html">Thomas McLain Portfolio</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto py-4 py-lg-0">
+                        <li class="nav-item"><a class="nav-link px-lg-3 py-3 py-lg-4" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link px-lg-3 py-3 py-lg-4" href="fromscratch.html">Favorite Topic</a></li>
+                        <li class="nav-item"><a class="nav-link px-lg-3 py-3 py-lg-4" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- Page Header-->
+        <header class="masthead" style="background-image: url('assets/img/professional.jpg')">
+            <div class="container position-relative px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <div class="col-md-10 col-lg-8 col-xl-7">
+                        <div class="site-heading">
+                            <h1>Thomas McLain</h1>
+                            <span class="subheading">My portfolio</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- Main Content-->
+        <main class="container px-4 px-lg-5 home-content" id="top">
+            <div class="row gx-4 gx-lg-5 justify-content-center">
+                <div class="col-md-10 col-lg-8 col-xl-7">
+                    <section class="profile-section" id="about" aria-labelledby="about-title">
+                        <p class="eyebrow">A little about me</p>
+                        <h2 id="about-title">About Me</h2>
+                        <p class="section-intro">
+                            Welcome! I’m a Information Systems majorwho enjoys software development and technology. I believe good work starts with curiosity,
+                            thoughtful collaboration, and a willingness to keep learning.
+                        </p>
+                        <a class="btn btn-primary text-uppercase" href="#resume">Explore my resume</a>
+                    </section>
+
+                    <section class="profile-section" id="resume" aria-labelledby="resume-title">
+                        <p class="eyebrow">Experience &amp; background</p>
+                        <h2 id="resume-title">Resume</h2>
+                        <p class="section-intro">some info about me</p>
+
+                        <div class="resume-subsection">
+                            <h3>Professional summary</h3>
+                            <p>I am an Information Systems major currently interning in IT. I handle inventory management, basic IT support, and other technological needs.</p>
+                        </div>
+
+                        <div class="resume-subsection">
+                            <h3>Experience</h3>
+                            <article class="resume-entry">
+                                <h4>Assistant HVAC tech <span>BYUI</span></h4>
+                                <p class="entry-meta">Rexburg, ID · April 2025 – December 2025</p>
+                                <ul>
+                                    <li>Helped HVAC technicians with routine maintenance and repairs.</li>
+                                    <li>Lots of hands-on experience with HVAC systems.</li>
+                                </ul>
+                            </article>
+                            <article class="resume-entry">
+                                <h4>BYU MTC building crew <span>BYU</span></h4>
+                                <p class="entry-meta">Provo, UT · April 2026 – January 2027</p>
+                                <ul>
+                                    <li>Cleaning and maintaining the building.</li>
+                                    <li>Early hours were required.</li>
+                                </ul>
+                            </article>
+                        </div>
+
+                        <div class="resume-subsection">
+                            <h3>Education</h3>
+                            <article class="resume-entry">
+                                <h4>Bachelor of Science in Information Systems <span>Brigham Young University</span></h4>
+                                <p class="entry-meta">Provo, UT · 2029</p>
+                                <p>Minor in Computer Science</p>
+                            </article>
+                        </div>
+
+                        <div class="resume-subsection resume-columns">
+                            <div>
+                                <h3>Skills</h3>
+                                <p>Familiar with HTML, CSS, and Python.</p>
+                                <p>Adept in AI learning and training, ensuring professional standards and quality output, along with standard ethical practices.</p>
+                            </div>
+                            <div>
+                                <h3>Certifications &amp; projects</h3>
+                                <p>Working to get my AWS Certified Developer certification.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="profile-section" id="interests" aria-labelledby="interests-title">
+                        <p class="eyebrow">Beyond the resume</p>
+                        <h2 id="interests-title">What I enjoy</h2>
+                        <p class="section-intro">A few things that help me stay curious and balanced:</p>
+                        <ol class="interest-list">
+                            <li>Learning something new
+                                <ul>
+                                    <li>Learning more advanced web languages</li>
+                                    <li>Reading, movie watching, and other forms of entertainment</li>
+                                </ul>
+                            </li>
+                            <li>Making time for a quick game or two.</li>
+                            <li>Connecting with people and contributing to my community</li>
+                        </ol>
+                        <a class="back-to-top" href="#top">Back to top ↑</a>
+                    </section>
+                </div>
+            </div>
+        </main>
+        <!-- Footer-->
+        <footer class="border-top">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <div class="col-md-10 col-lg-8 col-xl-7">
+                        <ul class="list-inline text-center">
+                            <li class="list-inline-item">
+                                <a href="https://x.com/" aria-label="Visit X">
+                                    <span class="fa-stack fa-lg">
+                                        <i class="fas fa-circle fa-stack-2x"></i>
+                                        <i class="fab fa-twitter fa-stack-1x fa-inverse"></i>
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a href="https://www.facebook.com/" aria-label="Visit Facebook">
+                                    <span class="fa-stack fa-lg">
+                                        <i class="fas fa-circle fa-stack-2x"></i>
+                                        <i class="fab fa-facebook-f fa-stack-1x fa-inverse"></i>
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a href="https://github.com/" aria-label="Visit GitHub">
+                                    <span class="fa-stack fa-lg">
+                                        <i class="fas fa-circle fa-stack-2x"></i>
+                                        <i class="fab fa-github fa-stack-1x fa-inverse"></i>
+                                    </span>
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="small text-center text-muted fst-italic">Copyright &copy; Your Website 2023</div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+    </body>
+</html>
